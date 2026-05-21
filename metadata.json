@@ -1,0 +1,6 @@
+{
+  "name": "Baharigana - UKM Portofolio",
+  "description": "Website portofolio untuk Unit Kegiatan Mahasiswa (UKM) Pecinta Alam Baharigana. Menggabungkan laut dan gunung dengan balutan desain modern glassmorphism.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
